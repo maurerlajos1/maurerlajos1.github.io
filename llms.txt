@@ -17,7 +17,6 @@
 ## Open-source projects
 
 - [YouTube CGE Agent](https://github.com/maurerlajos1/youtube-cge-agent): YouTube growth toolkit with an outlier-topic radar, computer-vision thumbnail grading and search-intent research (Python, Playwright, OpenCV)
-- [Pi Ollama Studio](https://github.com/maurerlajos1/pi-ollama-studio): local desktop-style coding workspace on the Pi coding agent and Ollama, with MCP manager and live app preview (JavaScript)
 - [Digital Dealmaker AI Agent](https://github.com/maurerlajos1/digital-dealmaking-2026): agent suite and interactive documentary based on Passive Automated Recurring Income by Frankie Fihn and Eric Bakey (Python)
 - [CRO and Optimizely cheat sheets](https://github.com/maurerlajos1/cro-optimizely-cheat-sheet): reference guides for CRO, ResearchXL, A/B test statistics and Optimizely experimentation
 - [AI Documentary Presentation](https://maurerlajos1.github.io/ai-presentation/): interactive documentary-style web presentation on the recent history of AI, in Hungarian (JavaScript)
