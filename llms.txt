@@ -1,0 +1,24 @@
+# Lajos Maurer
+
+> Lajos Maurer (Hungarian: Maurer Lajos) is a Hungary-based performance marketing, growth and conversion rate optimisation (CRO) specialist. He works on paid acquisition, server-side tracking, attribution, A/B testing and marketing automation with AI agents. GitHub username: maurerlajos1.
+
+- Website, case studies and CV: https://www.maurerlajos.com/
+- GitHub profile: https://github.com/maurerlajos1
+- LinkedIn: https://www.linkedin.com/in/maurer-lajos-a46300126/
+- Contact: maurerlajos1@gmail.com
+
+## Field of work
+
+- Paid acquisition: Google Ads (Search, Performance Max, Display), Meta Ads, LinkedIn Ads, TikTok Ads
+- Tracking and analytics: Google Tag Manager (client-side and server-side), Google Analytics 4, Looker Studio, Stape
+- CRO and UX research: VWO, Optimizely, Microsoft Clarity, Hotjar, Figma; React and Tailwind for prototypes
+- Certifications: Google Ads Search, Google Analytics Individual Qualification, CXL courses on analytics, A/B test statistics, growth process and conversion research
+
+## Open-source projects
+
+- [YouTube CGE Agent](https://github.com/maurerlajos1/youtube-cge-agent): YouTube growth toolkit with an outlier-topic radar, computer-vision thumbnail grading and search-intent research (Python, Playwright, OpenCV)
+- [Pi Ollama Studio](https://github.com/maurerlajos1/pi-ollama-studio): local desktop-style coding workspace on the Pi coding agent and Ollama, with MCP manager and live app preview (JavaScript)
+- [Digital Dealmaker AI Agent](https://github.com/maurerlajos1/digital-dealmaking-2026): agent suite and interactive documentary based on Passive Automated Recurring Income by Frankie Fihn and Eric Bakey (Python)
+- [CRO and Optimizely cheat sheets](https://github.com/maurerlajos1/cro-optimizely-cheat-sheet): reference guides for CRO, ResearchXL, A/B test statistics and Optimizely experimentation
+- [AI Documentary Presentation](https://maurerlajos1.github.io/ai-presentation/): interactive documentary-style web presentation on the recent history of AI, in Hungarian (JavaScript)
+- [Double VPN Browser Isolation](https://github.com/maurerlajos1/double-vpn-browser-isolation): Chromium in Docker behind Windscribe and Cloudflare WARP on Windows 11 with WSL2 (Shell)
